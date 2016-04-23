@@ -18,4 +18,4 @@
 		
 6)  Приятного пользования
 
-
+![Android, UML, Histogram](https://cloud.githubusercontent.com/assets/8667027/14763725/e0cc2252-09a6-11e6-931b-f30a55eade98.png)
